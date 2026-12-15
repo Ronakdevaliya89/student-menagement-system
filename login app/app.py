@@ -1642,7 +1642,7 @@ def handle_login(expected_role=""):
                 msg = f"Invalid {selected_role} login"
             else:
                 msg = "Invalid username or password"
-
+    
     show_signup = login_role != "student"
     signup_target_role = login_role or "student"
     return render_template(
